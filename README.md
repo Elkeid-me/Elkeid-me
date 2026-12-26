@@ -1,6 +1,6 @@
 ### Hi!
 
-I'm Elkeid, pursuing master's degree in Peking University now, majoring in Computer Science.
+I'm Elkeid, pursuing a master's degree in Peking University now, majoring in Computer Science.
 
 Recently, I received my Bachelor of Science degree from Peking University.
 
